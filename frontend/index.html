@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Replixa – WhatsApp AI Auto Reply</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h2>Replixa</h2>
+  <p class="tagline">WhatsApp Business AI Auto Reply</p>
+
+  <!-- LOGIN -->
+  <div id="loginBox">
+    <input type="email" id="email" placeholder="Email">
+    <input type="password" id="password" placeholder="Password">
+    <button onclick="login()">Login</button>
+    <button class="secondary" onclick="signup()">Sign Up</button>
+  </div>
+
+  <!-- DASHBOARD -->
+  <div id="dashboard" style="display:none;">
+    <p>Plan: <b><span id="plan">FREE</span></b></p>
+    <p>WhatsApp Status: <span id="wa">Not Connected</span></p>
+
+    <button onclick="upgrade()">Upgrade ₹199/month</button>
+    <button onclick="connectWhatsApp()">Connect WhatsApp Business</button>
+    <button class="secondary" onclick="logout()">Logout</button>
+  </div>
+
+</div>
+
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
+
